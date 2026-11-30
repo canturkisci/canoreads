@@ -1,0 +1,2294 @@
+{
+  "generated": "2026-11-30",
+  "count": 88,
+  "books": [
+    {
+      "num": 1,
+      "title": "Antifragile",
+      "author": "Nassim Nicholas Taleb",
+      "bccls_formats": "Book, eBook, eAudiobook, Audio Book on CD",
+      "bccls_copies": "Book: 0 holds / 32; eBook: 0 holds / 4; eAudiobook: 0 holds / 1; Audio Book on CD: 0 holds / 3",
+      "bccls_notes": "All formats on one record; Book on shelf at Allendale-Lee, Bergenfield, Bogota, Closter, Edgewater, Englewood; Audio Book on CD on shelf at Hawthorne, Ramsey, West Orange",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Only German audiobook + IRB Media summaries",
+      "libby_ebook": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_notes": "Audiobook wait-details dialog read only",
+      "cover": "https://covers.openlibrary.org/b/id/9180157-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Antifragile-L.jpg"
+    },
+    {
+      "num": 2,
+      "title": "The Origin of Species",
+      "author": "Charles Darwin",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 10",
+      "bccls_notes": "On shelf at Allendale-Lee, Elmwood Park, Glen Ridge, Lyndhurst, Maywood",
+      "hoopla_ebook": {
+        "status": "now"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "Ebook borrowable on 2026-11-30 sweep (was not counted 2026-11-23); audiobook borrowable.",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "Audiobook 'On the Origin of Species By Means of Natural Selection' (12 hours) was available now on 2026-11-16 but not found on 2026-11-23 or 2026-11-30 sweeps (only a Sabina Radeva adaptation listed); ebook editions Notify Me / deep search only",
+      "cover": "https://covers.openlibrary.org/b/id/7153600-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Origin%20of%20Species-L.jpg"
+    },
+    {
+      "num": 3,
+      "title": "A Game of Thrones",
+      "author": "George R.R. Martin",
+      "bccls_formats": "Book, Audio Book on CD, Audio Books",
+      "bccls_copies": "Book: 0 holds / 97; Audio Book on CD: 0 holds / 14; Audio Books: 0 holds / 2",
+      "bccls_notes": "No eBook/eAudiobook; \"Audio Books\" is a separate physical audio format; Audio Books on shelf at Bergenfield, Ramsey",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Other Martin titles present; same-name music album",
+      "libby_ebook": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/9269962-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/A%20Game%20of%20Thrones-L.jpg"
+    },
+    {
+      "num": 4,
+      "title": "The Selfish Gene",
+      "author": "Richard Dawkins",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 2 holds / 11",
+      "bccls_notes": "eBook exists under separate \"40th anniversary edition\" record (OverDrive, 0 holds / 1 copy)",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Only summaries/study guides; a Marathi audiobook titled \"The Selfish Gene - Richard Dawkins\" by Deepa Deshmukh is not Dawkins' book (checked 2026-11-09)",
+      "libby_ebook": {
+        "status": "hold",
+        "wait": "~2 weeks"
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "4th/40th anniv. ed., OUP Oxford (checked 2026-10-12) — Audiobook found was a Marathi adaptation, not the Dawkins title (checked 2026-11-09)",
+      "cover": "https://covers.openlibrary.org/b/id/133936-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Selfish%20Gene-L.jpg"
+    },
+    {
+      "num": 5,
+      "title": "DNA: The Secret of Life",
+      "author": "James D. Watson",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 20",
+      "bccls_notes": "On shelf at Elmwood Park, Fair Lawn, Garfield, Hackensack, Harrington Park, Hasbrouck Heights",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "No match at all",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "Only hit was a different book, \"The Secret of Life\"",
+      "cover": null,
+      "cover_fallback": "https://covers.openlibrary.org/b/title/DNA%3A%20The%20Secret%20of%20Life-L.jpg"
+    },
+    {
+      "num": 6,
+      "title": "The Kite Runner",
+      "author": "Khaled Hosseini",
+      "bccls_formats": "Book, eBook, Large Print, eAudiobook, Audio Book on CD, Audio Books",
+      "bccls_copies": "Book: 0 holds / 117; eBook: 4 holds / 0; Large Print: 0 holds / 13; eAudiobook: 0 holds / 4; Audio Book on CD: 0 holds / 22; Audio Books: 0 holds / 2",
+      "bccls_notes": "eBook Checked Out (4 holds); eAudiobook 0 holds / 4 copies; widest format spread",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "2007 film + study guides only",
+      "libby_ebook": {
+        "status": "hold",
+        "wait": "~10 weeks"
+      },
+      "libby_audio": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/14846827-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Kite%20Runner-L.jpg"
+    },
+    {
+      "num": 7,
+      "title": "Sea of Rust",
+      "author": "C. Robert Cargill",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 6",
+      "bccls_notes": "On shelf at Bergenfield, Bloomfield, Elmwood Park, Montclair, Ridgefield Park, West Orange",
+      "hoopla_ebook": {
+        "status": "now"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "—",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/10871926-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Sea%20of%20Rust-L.jpg"
+    },
+    {
+      "num": 8,
+      "title": "Freakonomics",
+      "author": "Steven D. Levitt",
+      "bccls_formats": "Book, Large Print, Audio Book on CD, Nonmusical Sound Recording, eBook, eAudiobook",
+      "bccls_copies": "Book: 0 holds / 69; Large Print: 0 holds / 5; Audio Book on CD: 0 holds / 13; Nonmusical Sound Recording: 0 holds / 1; eBook: 0 holds / 3; eAudiobook: 0 holds / 2",
+      "bccls_notes": "eBook/eAudiobook figures retained from 2026-11-09 (separate catalog group, not captured 2026-11-30); Nonmusical Sound Recording currently unavailable (0 holds / 1 copy)",
+      "hoopla_ebook": {
+        "status": "now"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "2 editions of each; also \"Best of Freakonomics\" audio",
+      "libby_ebook": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/11172914-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Freakonomics-L.jpg"
+    },
+    {
+      "num": 9,
+      "title": "The Book of Why",
+      "author": "Judea Pearl",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 1 hold / 6",
+      "bccls_notes": "On shelf at Bergenfield, Hasbrouck Heights; Closter, Fort Lee, Weehawken Unavailable (2026-11-23)",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Only IRB Media summaries",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/8179733-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Book%20of%20Why-L.jpg"
+    },
+    {
+      "num": 10,
+      "title": "CISSP Official (ISC)2 Study Guide",
+      "author": "James Michael Stewart (list)",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 5",
+      "bccls_notes": "⚠️ Author mismatch: catalog's editions are all by Mike Chapple (newest 2024); no Stewart edition found. On shelf at Fort Lee only; Livingston, Mahwah, Montclair–Bellevue Ave Unavailable (2026-11-23)",
+      "hoopla_ebook": {
+        "status": "now"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "Found as ISC2 CISSP Official Study Guide, Chapple-led 10th-ed. ebook / 9th-ed. audiobook (checked 2026-11-30); was not found 2026-11-23",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "Chapple editions found but not owned",
+      "cover": null,
+      "cover_fallback": "https://covers.openlibrary.org/b/title/CISSP%20Official%20%28ISC%292%20Study%20Guide-L.jpg"
+    },
+    {
+      "num": 11,
+      "title": "The Pentium Chronicles",
+      "author": "Robert P. Colwell",
+      "bccls_formats": "—",
+      "bccls_copies": "—",
+      "bccls_notes": "Not held (0 results after two query variants)",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Not found",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "Libby could not verify on 2026-10-12 (no search results)",
+      "cover": "https://covers.openlibrary.org/b/id/306651-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Pentium%20Chronicles-L.jpg"
+    },
+    {
+      "num": 12,
+      "title": "Bursts",
+      "author": "Albert-László Barabási",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 2",
+      "bccls_notes": "Dutton, 2010",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Unrelated results only",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/6448418-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Bursts-L.jpg"
+    },
+    {
+      "num": 13,
+      "title": "Skin in the Game",
+      "author": "Nassim Nicholas Taleb",
+      "bccls_formats": "Book, eBook, eAudiobook",
+      "bccls_copies": "Book: 0 holds / 40; eBook: 0 holds / 1; eAudiobook: holds/copies not shown (Checked Out)",
+      "bccls_notes": "All tabs on one record; separate Korean-language edition also listed; eAudiobook Checked Out (2026-11-30, no figures shown)",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "IRB Media summary only",
+      "libby_ebook": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "hold",
+        "wait": "Available soon"
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/10856868-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Skin%20in%20the%20Game-L.jpg"
+    },
+    {
+      "num": 14,
+      "title": "Red Card",
+      "author": "Ken Bensinger",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 20",
+      "bccls_notes": "Simon & Schuster, 2018",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "—",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/13505550-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Red%20Card-L.jpg"
+    },
+    {
+      "num": 15,
+      "title": "You Can Stop Humming Now",
+      "author": "Daniela Lamas",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 5",
+      "bccls_notes": "Little, Brown, 2018",
+      "hoopla_ebook": {
+        "status": "now"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "—",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "Transiently showed as available; re-verified twice as Not owned (checked 2026-10-05)",
+      "cover": null,
+      "cover_fallback": "https://covers.openlibrary.org/b/title/You%20Can%20Stop%20Humming%20Now-L.jpg"
+    },
+    {
+      "num": 16,
+      "title": "Moneyball",
+      "author": "Michael Lewis",
+      "bccls_formats": "Book, Large Print, eBook, eAudiobook, Audio Book on CD",
+      "bccls_copies": "Book: 1 hold / 53; Large Print: 0 holds / 2; eBook: holds/copies not shown (Checked Out); eAudiobook: 0 holds / 2; Audio Book on CD: 0 holds / 7",
+      "bccls_notes": "Formats aggregated across print + digital records; eBook Checked Out on 2026-11-30 sweep (no holds/total shown); eAudiobook figure retained from 2026-11-16; Audio Book on CD figure retained from 2026-11-23 (not in this week's record); 2011 film (Blu-ray/DVD) excluded",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Summaries only",
+      "libby_ebook": {
+        "status": "hold",
+        "wait": "~2 weeks"
+      },
+      "libby_audio": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/467718-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Moneyball-L.jpg"
+    },
+    {
+      "num": 17,
+      "title": "The Blind Side",
+      "author": "Michael Lewis",
+      "bccls_formats": "Book, Audio Book on CD, eBook, eAudiobook",
+      "bccls_copies": "Book: 0 holds / 52; Audio Book on CD: 0 holds / 1; eBook: 0 holds / 2; eAudiobook: 0 holds / 2",
+      "bccls_notes": "Formats aggregated across print + digital records; eBook/eAudiobook figures retained from 2026-11-23 (separate record, not re-verified 2026-11-30); 2010 film (DVD/Blu-ray) excluded",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Summaries only",
+      "libby_ebook": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/1195401-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Blind%20Side-L.jpg"
+    },
+    {
+      "num": 18,
+      "title": "The New New Thing",
+      "author": "Michael Lewis",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 6",
+      "bccls_notes": "Two separate Book records",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "IRB Media summary only",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/809757-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20New%20New%20Thing-L.jpg"
+    },
+    {
+      "num": 19,
+      "title": "The Death of Common Sense",
+      "author": "Philip K. Howard",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 6",
+      "bccls_notes": "Random House, 1994",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Not found",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/287878-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Death%20of%20Common%20Sense-L.jpg"
+    },
+    {
+      "num": 20,
+      "title": "The Lost Art of Drawing the Line",
+      "author": "Philip K. Howard",
+      "bccls_formats": "—",
+      "bccls_copies": "—",
+      "bccls_notes": "Not found in catalog",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Not found",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/9257294-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Lost%20Art%20of%20Drawing%20the%20Line-L.jpg"
+    },
+    {
+      "num": 21,
+      "title": "Class Warfare",
+      "author": "Steven Brill",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 2",
+      "bccls_notes": "Simon & Schuster, 2011",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Unrelated results only",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/6900445-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Class%20Warfare-L.jpg"
+    },
+    {
+      "num": 22,
+      "title": "The Life and Games of Mikhail Tal",
+      "author": "Mikhail Tal",
+      "bccls_formats": "—",
+      "bccls_copies": "—",
+      "bccls_notes": "Not found in catalog",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Not found",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/909457-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Life%20and%20Games%20of%20Mikhail%20Tal-L.jpg"
+    },
+    {
+      "num": 23,
+      "title": "The Creature from Jekyll Island",
+      "author": "G. Edward Griffin",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 1 hold / 4",
+      "bccls_notes": "American Media, 2002–2010; on shelf at Cresskill only (2026-11-23); Closter, Oradell, Wyckoff Unavailable",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "Audiobook is a different edition: 'A Second Look at the Federal Reserve' (Novel Audio, 2015) (checked 2026-10-12)",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/703969-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Creature%20from%20Jekyll%20Island-L.jpg"
+    },
+    {
+      "num": 24,
+      "title": "Dualism",
+      "author": "Bill DeSmedt",
+      "bccls_formats": "—",
+      "bccls_copies": "—",
+      "bccls_notes": "Not held under that author/title",
+      "hoopla_ebook": {
+        "status": "now"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "—",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/9004708-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Dualism-L.jpg"
+    },
+    {
+      "num": 25,
+      "title": "The Heavenfield",
+      "author": "I.G. Hulme",
+      "bccls_formats": "—",
+      "bccls_copies": "—",
+      "bccls_notes": "Not held",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Not found",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "Libby could not verify on 2026-10-12 (no search results)",
+      "cover": null,
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Heavenfield-L.jpg"
+    },
+    {
+      "num": 26,
+      "title": "Deep Medicine",
+      "author": "Eric J. Topol",
+      "bccls_formats": "Book, Audio Book on CD, eAudiobook",
+      "bccls_copies": "Book: 0 holds / 9; Audio Book on CD: 0 holds / 1; eAudiobook: 0 holds / 1",
+      "bccls_notes": "Two records: Book + Audio Book on CD; separate record holds eAudiobook (0 holds / 1) — re-verified 2026-11-30",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "Audiobook only (Topol); the \"Deep Medicine\" ebook is by a different author (William Stewart) (checked 2026-11-09)",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_notes": "Only the audiobook edition is in the Libby catalog (re-verified 2026-10-05)",
+      "cover": "https://covers.openlibrary.org/b/id/9167490-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Deep%20Medicine-L.jpg"
+    },
+    {
+      "num": 27,
+      "title": "Chasing the Invisible",
+      "author": "Thomas Grogan",
+      "bccls_formats": "—",
+      "bccls_copies": "—",
+      "bccls_notes": "Not found",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Not found",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": null,
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Chasing%20the%20Invisible-L.jpg"
+    },
+    {
+      "num": 28,
+      "title": "Extinction Countdown",
+      "author": "James D. Prescott",
+      "bccls_formats": "—",
+      "bccls_copies": "—",
+      "bccls_notes": "Not held",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Not found",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "Libby could not verify on 2026-10-12 (no search results)",
+      "cover": "https://covers.openlibrary.org/b/id/11491815-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Extinction%20Countdown-L.jpg"
+    },
+    {
+      "num": 29,
+      "title": "Extinction Code",
+      "author": "James D. Prescott",
+      "bccls_formats": "—",
+      "bccls_copies": "—",
+      "bccls_notes": "Not held",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Not found",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "Libby could not verify on 2026-10-12 (no search results)",
+      "cover": "https://covers.openlibrary.org/b/id/10665222-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Extinction%20Code-L.jpg"
+    },
+    {
+      "num": 30,
+      "title": "Upheaval",
+      "author": "Jared Diamond",
+      "bccls_formats": "Book, Audio Book on CD, Audio Books, eBook, eAudiobook",
+      "bccls_copies": "Book: 0 holds / 40; Audio Book on CD: 0 holds / 4; Audio Books: 0 holds / 1; eBook: 0 holds / 3; eAudiobook: 0 holds / 2",
+      "bccls_notes": "Separate record holds eBook (0 holds / 3) and eAudiobook (0 holds / 2) — not re-verified 2026-11-30, figures retained. Korean + Chinese print editions also held.",
+      "hoopla_ebook": {
+        "status": "now"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "—",
+      "libby_ebook": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/12915207-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Upheaval-L.jpg"
+    },
+    {
+      "num": 31,
+      "title": "The Fifth Risk",
+      "author": "Michael Lewis",
+      "bccls_formats": "Book, Large Print, eBook",
+      "bccls_copies": "Book: 0 holds / 53; Large Print: 1 hold / 4; eBook: 3 holds / 0",
+      "bccls_notes": "eBook Checked Out on OverDrive, 3 holds (separate record, 'Undoing democracy') — figure retained from 2026-11-16, not re-verified 2026-11-30; Large Print on shelf at Franklin Lakes, Hawthorne, Livingston, River Vale",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "IRB Media summary only",
+      "libby_ebook": {
+        "status": "hold",
+        "wait": "~6 weeks"
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/10285490-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Fifth%20Risk-L.jpg"
+    },
+    {
+      "num": 32,
+      "title": "Moonwalking with Einstein",
+      "author": "Joshua Foer",
+      "bccls_formats": "Book, eBook, Large Print, eAudiobook, Audio Book on CD",
+      "bccls_copies": "Book: 0 holds / 51; eBook: 0 holds / 1; Large Print: 0 holds / 3; eAudiobook: 0 holds / 1; Audio Book on CD: 0 holds / 4",
+      "bccls_notes": "Korean ed. also held",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Summaries only",
+      "libby_ebook": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/14426425-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Moonwalking%20with%20Einstein-L.jpg"
+    },
+    {
+      "num": 33,
+      "title": "One Giant Leap",
+      "author": "Charles Fishman",
+      "bccls_formats": "Book, Large Print, eAudiobook, Audio Book on CD",
+      "bccls_copies": "Book: 0 holds / 32; Large Print: 0 holds / 1; eAudiobook: holds/copies not shown (Checked Out); Audio Book on CD: 0 holds / 1",
+      "bccls_notes": "All Available",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "Audiobook only (Fishman); other \"One Giant Leap\" ebooks are by different authors (checked 2026-11-09)",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "hold",
+        "wait": "~2 weeks"
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/8753728-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/One%20Giant%20Leap-L.jpg"
+    },
+    {
+      "num": 34,
+      "title": "The Space Between Worlds",
+      "author": "Micaiah Johnson",
+      "bccls_formats": "Book, eBook",
+      "bccls_copies": "Book: 0 holds / 20; eBook: holds/copies not shown (Check Availability)",
+      "bccls_notes": "eBook via external OverDrive check-availability link",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "No Johnson edition found",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/10211392-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Space%20Between%20Worlds-L.jpg"
+    },
+    {
+      "num": 35,
+      "title": "11.22.63",
+      "author": "Stephen King",
+      "bccls_formats": "—",
+      "bccls_copies": "—",
+      "bccls_notes": "Book not held (checked 2026-11-23); 2016 TV miniseries DVD held: 0 holds / 29, on shelf at Allendale-Lee, Bergenfield, Carlstadt, Demarest, East Rutherford, Edgewater; not re-verified 2026-11-30 (only the DVD adaptation surfaced)",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Not found",
+      "libby_ebook": {
+        "status": "hold",
+        "wait": "Available soon"
+      },
+      "libby_audio": {
+        "status": "hold",
+        "wait": "~10 weeks"
+      },
+      "libby_notes": "Resolved via '11/22/63' catalog suggestion; two audiobook editions listed (~10 weeks and ~2 weeks) (checked 2026-10-05); Libby could not verify on 2026-10-12 (no search results); could not verify on 2026-10-12; kept 2026-10-05 statuses — Libby could not verify on 2026-11-09; kept 2026-11-02 values; Libby could not verify on 2026-11-16; kept 2026-11-02 values; Libby could not verify on 2026-11-23; kept 2026-11-02 values; Libby could not verify on 2026-11-30; kept 2026-11-02 values",
+      "cover": "https://covers.openlibrary.org/b/id/10713447-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/11.22.63-L.jpg"
+    },
+    {
+      "num": 36,
+      "title": "Pedigree",
+      "author": "Lauren A. Rivera",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 2",
+      "bccls_notes": "Single format",
+      "hoopla_ebook": {
+        "status": "now"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "—",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/12761160-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Pedigree-L.jpg"
+    },
+    {
+      "num": 37,
+      "title": "The Pattern Seekers",
+      "author": "Simon Baron-Cohen",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 18",
+      "bccls_notes": "Korean ed. 0/2",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "—",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/10439615-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Pattern%20Seekers-L.jpg"
+    },
+    {
+      "num": 38,
+      "title": "Snakes in Suits",
+      "author": "Paul Babiak",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 2 (2006 ed.); Book: 0 holds / 2 (2019 ed.)",
+      "bccls_notes": "Two editions held: 2006 ed. on shelf at Cresskill, Upper Saddle River; 2019 ed. on shelf at Emerson, Ridgefield",
+      "hoopla_ebook": {
+        "status": "now"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "Ebook is the Revised Edition (2019) (checked 2026-11-09)",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/37642-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Snakes%20in%20Suits-L.jpg"
+    },
+    {
+      "num": 39,
+      "title": "The Shock Doctrine",
+      "author": "Naomi Klein",
+      "bccls_formats": "Book, eBook, Audio Book on CD",
+      "bccls_copies": "Book: 0 holds / 18; eBook: 1 hold / 0; Audio Book on CD: 0 holds / 1",
+      "bccls_notes": "eBook Checked Out; CD Available (on shelf at Lyndhurst); documentary DVDs also held",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "Audiobook only, abridged edition (2007) (checked 2026-11-09)",
+      "libby_ebook": {
+        "status": "hold",
+        "wait": "~4 weeks"
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/13748432-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Shock%20Doctrine-L.jpg"
+    },
+    {
+      "num": 40,
+      "title": "System Design Interview",
+      "author": "Alex Xu",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book Vol. 1: 2 holds / 5; Book Vol. 2: 0 holds / 4",
+      "bccls_notes": "Checked Out — no items available to borrow (2026-11-30); Vol. 1: 2 holds / 5; all listed branches Unavailable: Hasbrouck Heights, Hoboken, Mahwah, Millburn, Wood-Ridge; no e-formats in catalog",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Other authors' books only",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "Alex Xu's edition not in Libby catalog; similarly-titled books by other authors not owned (checked 2026-10-05); Libby could not verify on 2026-10-12 (no search results); could not verify on 2026-10-12; could not verify on 2026-11-16",
+      "cover": "https://covers.openlibrary.org/b/id/13213682-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/System%20Design%20Interview-L.jpg"
+    },
+    {
+      "num": 41,
+      "title": "Inspired",
+      "author": "Marty Cagan",
+      "bccls_formats": "Book, eBook",
+      "bccls_copies": "Book: 0 holds / 6; eBook: 0 holds / 2",
+      "bccls_notes": "Separate records for print vs eBook; eBook 0 holds / 2 (checked 2026-11-30; was Check Availability 2026-11-23)",
+      "hoopla_ebook": {
+        "status": "now"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "Ebook is the 2nd edition (2017); audiobook is a 2025 edition (checked 2026-11-09)",
+      "libby_ebook": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "hold",
+        "wait": "~2 weeks"
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/9700654-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Inspired-L.jpg"
+    },
+    {
+      "num": 42,
+      "title": "An Elegant Defense",
+      "author": "Matt Richtel",
+      "bccls_formats": "Book, Large Print",
+      "bccls_copies": "Book: 0 holds / 24; Large Print: 0 holds / 3",
+      "bccls_notes": "—",
+      "hoopla_ebook": {
+        "status": "now"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "—",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/8797670-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/An%20Elegant%20Defense-L.jpg"
+    },
+    {
+      "num": 43,
+      "title": "Invisible Planets",
+      "author": "Ken Liu",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 7",
+      "bccls_notes": "Anthology edited/translated by Liu",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Not found",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/8496280-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Invisible%20Planets-L.jpg"
+    },
+    {
+      "num": 44,
+      "title": "Editing Humanity",
+      "author": "Kevin Davies",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 3",
+      "bccls_notes": "Single format",
+      "hoopla_ebook": {
+        "status": "now"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "—",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": null,
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Editing%20Humanity-L.jpg"
+    },
+    {
+      "num": 45,
+      "title": "Smart and Gets Things Done",
+      "author": "Joel Spolsky",
+      "bccls_formats": "—",
+      "bccls_copies": "—",
+      "bccls_notes": "No useful hits after two query variants",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Not found",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/1971207-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Smart%20and%20Gets%20Things%20Done-L.jpg"
+    },
+    {
+      "num": 46,
+      "title": "The Secret Pulse of Time",
+      "author": "Stefan Klein",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 1",
+      "bccls_notes": "Single format",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Not found",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "Libby could not verify on 2026-10-12 (no search results)",
+      "cover": "https://covers.openlibrary.org/b/id/2976845-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Secret%20Pulse%20of%20Time-L.jpg"
+    },
+    {
+      "num": 47,
+      "title": "Difficult Conversations",
+      "author": "Douglas Stone",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 17",
+      "bccls_notes": "Single format",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "HBR \"Various Authors\" edition + IRB summary only; Stone/Patton/Heen book absent (checked 2026-11-09)",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/2555094-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Difficult%20Conversations-L.jpg"
+    },
+    {
+      "num": 48,
+      "title": "The Case against Perfection",
+      "author": "Michael J. Sandel",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 4",
+      "bccls_notes": "Single format",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "—",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/1336048-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Case%20against%20Perfection-L.jpg"
+    },
+    {
+      "num": 49,
+      "title": "Ubik",
+      "author": "Philip K. Dick",
+      "bccls_formats": "Book, eBook, eAudiobook, Audio Book on CD",
+      "bccls_copies": "Book: 0 holds / 4; eBook: holds/copies not shown (Check Availability); eAudiobook: holds/copies not shown (Check Availability); Audio Book on CD: 0 holds / 1",
+      "bccls_notes": "All 4 formats on one record; eBook/eAudiobook via OverDrive \"Check Availability\"",
+      "hoopla_ebook": {
+        "status": "now"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "—",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/5018327-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Ubik-L.jpg"
+    },
+    {
+      "num": 50,
+      "title": "Valis",
+      "author": "Philip K. Dick",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 2",
+      "bccls_notes": "Collection \"VALIS and later novels\" also held (0/2)",
+      "hoopla_ebook": {
+        "status": "now"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "—",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/9251944-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Valis-L.jpg"
+    },
+    {
+      "num": 51,
+      "title": "Martian Time-Slip",
+      "author": "Philip K. Dick",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 4",
+      "bccls_notes": "Contained in omnibus 'Five novels of the 1960s & 70s' (Library of America); no standalone; on shelf at Montclair, Ridgefield",
+      "hoopla_ebook": {
+        "status": "now"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "—",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/1009649-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Martian%20Time-Slip-L.jpg"
+    },
+    {
+      "num": 52,
+      "title": "The Seductions of Quantification",
+      "author": "Sally Engle Merry",
+      "bccls_formats": "—",
+      "bccls_copies": "—",
+      "bccls_notes": "No holdings found",
+      "hoopla_ebook": {
+        "status": "now"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "—",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "Libby could not verify on 2026-10-12 (no search results)",
+      "cover": null,
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Seductions%20of%20Quantification-L.jpg"
+    },
+    {
+      "num": 53,
+      "title": "Can't Hurt Me",
+      "author": "David Goggins",
+      "bccls_formats": "Book, eBook",
+      "bccls_copies": "Book: 4 holds / 28; eBook: 0 holds / 2",
+      "bccls_notes": "eBook 0 holds / 2 (checked 2026-11-30; was 0 holds / 7 retained from 2026-11-16); Korean + Chinese translations also held",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "Audiobook only (Goggins); ebook is only a summary (checked 2026-11-09)",
+      "libby_ebook": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "Audiobook found was a German edition, Not owned (checked 2026-11-09)",
+      "cover": "https://covers.openlibrary.org/b/id/8305903-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Can%27t%20Hurt%20Me-L.jpg"
+    },
+    {
+      "num": 54,
+      "title": "Frames of Mind",
+      "author": "Howard Gardner",
+      "bccls_formats": "Book, eBook",
+      "bccls_copies": "Book: 0 holds / 4; eBook: holds/copies not shown (Check Availability)",
+      "bccls_notes": "eBook via OverDrive \"Check Availability\" (2011 ed.)",
+      "hoopla_ebook": {
+        "status": "now"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "—",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/5443225-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Frames%20of%20Mind-L.jpg"
+    },
+    {
+      "num": 55,
+      "title": "The Death of Human Capital?",
+      "author": "Phillip Brown",
+      "bccls_formats": "—",
+      "bccls_copies": "—",
+      "bccls_notes": "No holdings found",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Not found",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": null,
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Death%20of%20Human%20Capital%3F-L.jpg"
+    },
+    {
+      "num": 56,
+      "title": "The Global Auction",
+      "author": "Phillip Brown",
+      "bccls_formats": "—",
+      "bccls_copies": "—",
+      "bccls_notes": "No holdings found",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Not found",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/9548070-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Global%20Auction-L.jpg"
+    },
+    {
+      "num": 57,
+      "title": "Higher Education and Corporate Realities",
+      "author": "Phillip Brown",
+      "bccls_formats": "—",
+      "bccls_copies": "—",
+      "bccls_notes": "No holdings found",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Not found",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/3875440-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Higher%20Education%20and%20Corporate%20Realities-L.jpg"
+    },
+    {
+      "num": 58,
+      "title": "Türk Mitolojisi Atlası",
+      "author": "Bartu Bölükbaşı",
+      "bccls_formats": "—",
+      "bccls_copies": "—",
+      "bccls_notes": "No holdings found",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Not found",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "Libby could not verify on 2026-10-12 (no search results)",
+      "cover": null,
+      "cover_fallback": "https://covers.openlibrary.org/b/title/T%C3%BCrk%20Mitolojisi%20Atlas%C4%B1-L.jpg"
+    },
+    {
+      "num": 59,
+      "title": "Semerkant",
+      "author": "Amin Maalouf",
+      "bccls_formats": "—",
+      "bccls_copies": "—",
+      "bccls_notes": "No holdings found (tried \"Samarkand\" too)",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Not found",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "Libby could not verify on 2026-10-12 (no search results)",
+      "cover": null,
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Semerkant-L.jpg"
+    },
+    {
+      "num": 60,
+      "title": "The Invincible",
+      "author": "Stanisław Lem",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 2",
+      "bccls_notes": "Single format",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "Audiobook only (Lem, English Brilliance); \"The Invincible\" ebook is by Nicholas Roerich, a different book (checked 2026-11-09)",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": null,
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Invincible-L.jpg"
+    },
+    {
+      "num": 61,
+      "title": "Plunder",
+      "author": "Brendan Ballou",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 13",
+      "bccls_notes": "Single format",
+      "hoopla_ebook": {
+        "status": "now"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "—",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/13829847-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Plunder-L.jpg"
+    },
+    {
+      "num": 62,
+      "title": "Return From the Stars",
+      "author": "Stanisław Lem",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 1",
+      "bccls_notes": "Single format",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Not found",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": null,
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Return%20From%20the%20Stars-L.jpg"
+    },
+    {
+      "num": 63,
+      "title": "Wake Me After the Apocalypse",
+      "author": "Jordan Rivet",
+      "bccls_formats": "—",
+      "bccls_copies": "—",
+      "bccls_notes": "No holdings found",
+      "hoopla_ebook": {
+        "status": "now"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "—",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/11595548-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Wake%20Me%20After%20the%20Apocalypse-L.jpg"
+    },
+    {
+      "num": 64,
+      "title": "The Numbers Game",
+      "author": "Michael Blastland",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 2",
+      "bccls_notes": "Single format",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Other authors' books only",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/6545681-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Numbers%20Game-L.jpg"
+    },
+    {
+      "num": 65,
+      "title": "Yasamdan Esintiler",
+      "author": "Coskun Isci",
+      "bccls_formats": "—",
+      "bccls_copies": "—",
+      "bccls_notes": "No holdings found",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Not found",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "Libby could not verify on 2026-10-12 (no search results)",
+      "cover": null,
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Yasamdan%20Esintiler-L.jpg"
+    },
+    {
+      "num": 66,
+      "title": "The Accidental Species",
+      "author": "Henry Gee",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 3",
+      "bccls_notes": "Single format",
+      "hoopla_ebook": {
+        "status": "now"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Ebook Borrow verified on title page (checked 2026-10-26); no audiobook edition found (was borrowable 2026-10-19)",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "Libby could not verify on 2026-10-12 (no search results)",
+      "cover": "https://covers.openlibrary.org/b/id/7269158-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Accidental%20Species-L.jpg"
+    },
+    {
+      "num": 67,
+      "title": "Neuromancer",
+      "author": "William Gibson",
+      "bccls_formats": "Book, eBook, Audio Books",
+      "bccls_copies": "Book: 1 hold / 25; eBook: 2 holds / 0; Audio Books: 0 holds / 1",
+      "bccls_notes": "eBook Checked Out (2 holds, OverDrive); Audio Books 0 holds / 1, on shelf at Lyndhurst",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Only Gibson audiobook found is Russian-language; no English audiobook or ebook (checked 2026-11-30)",
+      "libby_ebook": {
+        "status": "hold",
+        "wait": "~3 weeks"
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "No audiobook edition of Neuromancer (checked 2026-10-05); ebook hold ~3 weeks (checked 2026-11-30)",
+      "cover": "https://covers.openlibrary.org/b/id/283860-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Neuromancer-L.jpg"
+    },
+    {
+      "num": 68,
+      "title": "The Peripheral",
+      "author": "William Gibson",
+      "bccls_formats": "Book, Large Print, eAudiobook, Audio Book on CD",
+      "bccls_copies": "Book: 0 holds / 33; Large Print: 0 holds / 1; eAudiobook: 0 holds / 4; Audio Book on CD: 0 holds / 2",
+      "bccls_notes": "Spanish eBook + Jackpot-trilogy eBook as separate records (Jackpot Trilogy eBook 5 holds); Spanish/Korean editions also held",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "No Hoopla record found on 2026-10-26 re-verification (author page checked); audio was borrowable 2026-10-19",
+      "libby_ebook": {
+        "status": "hold",
+        "wait": "Unknown wait"
+      },
+      "libby_audio": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_notes": "Ebook on waitlist (Unknown wait); audiobook available now (checked 2026-11-30)",
+      "cover": "https://covers.openlibrary.org/b/id/8787492-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Peripheral-L.jpg"
+    },
+    {
+      "num": 69,
+      "title": "The Unaccountability Machine",
+      "author": "Dan Davies",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 2",
+      "bccls_notes": "Only format held",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "Could not verify on 2026-10-19 (no matching title found in re-check); kept 2026-10-12 values",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/15219579-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Unaccountability%20Machine-L.jpg"
+    },
+    {
+      "num": 70,
+      "title": "They're Made Out of Meat",
+      "author": "Terry Bisson",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 1",
+      "bccls_notes": "Contained in anthology 'New skies' (2003): Book 0 holds / 1 copy; no standalone (checked 2026-10-12) — Held only in the anthology 'New skies: an anthology of today's science fiction' (checked 2026-10-26)",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Not found",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "Libby could not verify on 2026-10-12 (no search results)",
+      "cover": null,
+      "cover_fallback": "https://covers.openlibrary.org/b/title/They%27re%20Made%20Out%20of%20Meat-L.jpg"
+    },
+    {
+      "num": 71,
+      "title": "2001: A Space Odyssey",
+      "author": "Arthur C. Clarke",
+      "bccls_formats": "Book, Audio Book on CD",
+      "bccls_copies": "Book: 0 holds / 40; Audio Book on CD: 0 holds / 2",
+      "bccls_notes": "Film DVDs also listed",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "No Clarke original found",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/15170836-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/2001%3A%20A%20Space%20Odyssey-L.jpg"
+    },
+    {
+      "num": 72,
+      "title": "Ender's Game",
+      "author": "Orson Scott Card",
+      "bccls_formats": "Book, Audio Book on CD, Audio Books",
+      "bccls_copies": "Book: 5 holds / 102; Audio Book on CD: 0 holds / 6; Audio Books: 0 holds / 1",
+      "bccls_notes": "eAudiobook as separate record (\"Ender Wiggin Series, Book 1\")",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "Audiobook only (English Macmillan Audio); ebook is only a study guide/philosophy/summary (checked 2026-11-09)",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_notes": "Ebook (Tor ed.) 'Not owned'; audiobook Available now (checked 2026-10-05)",
+      "cover": "https://covers.openlibrary.org/b/id/12996033-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Ender%27s%20Game-L.jpg"
+    },
+    {
+      "num": 73,
+      "title": "Confidential",
+      "author": "John Nolan",
+      "bccls_formats": "—",
+      "bccls_copies": "—",
+      "bccls_notes": "Not found",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Not found (checked 2026-11-30); 222 results, first page only — a match on a later page cannot be ruled out",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "Libby could not verify on 2026-10-12 (no search results)",
+      "cover": "https://covers.openlibrary.org/b/id/9429257-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Confidential-L.jpg"
+    },
+    {
+      "num": 74,
+      "title": "Confidential: Uncover Your Competitors' Top Business Secrets",
+      "author": "John A. Nolan",
+      "bccls_formats": "—",
+      "bccls_copies": "—",
+      "bccls_notes": "Not found",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Not found",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "Libby could not verify on 2026-10-12 (no search results)",
+      "cover": null,
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Confidential%3A%20Uncover%20Your%20Competitors%27%20Top%20Business%20Secrets-L.jpg"
+    },
+    {
+      "num": 75,
+      "title": "Bullshit Jobs",
+      "author": "David Graeber",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 1 hold / 14",
+      "bccls_notes": "Single format",
+      "hoopla_ebook": {
+        "status": "now"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Ebook Borrow verified on title page (checked 2026-10-26); no audiobook edition found (was borrowable 2026-10-19)",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/8798647-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Bullshit%20Jobs-L.jpg"
+    },
+    {
+      "num": 76,
+      "title": "The Dawn of Everything",
+      "author": "David Graeber",
+      "bccls_formats": "Book, eBook, eAudiobook",
+      "bccls_copies": "Book: 0 holds / 59; eBook: 0 holds / 1; eAudiobook: holds/copies not shown (Checked Out)",
+      "bccls_notes": "eBook/eAudiobook Checked Out (2026-11-23), no holds/copies figure shown",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "Audiobook Borrow verified on title page (Graeber with David Wengrow); no ebook edition found (checked 2026-11-09)",
+      "libby_ebook": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "hold",
+        "wait": "Available soon"
+      },
+      "libby_notes": "Audiobook now available (checked 2026-10-12)",
+      "cover": "https://covers.openlibrary.org/b/id/11359192-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Dawn%20of%20Everything-L.jpg"
+    },
+    {
+      "num": 77,
+      "title": "The Math of Life and Death",
+      "author": "Kit Yates",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 12",
+      "bccls_notes": "Single format",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "Audiobook Borrow verified on title page (checked 2026-10-26); no ebook edition found (was borrowable 2026-10-19)",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/9261745-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Math%20of%20Life%20and%20Death-L.jpg"
+    },
+    {
+      "num": 78,
+      "title": "On China",
+      "author": "Henry Kissinger",
+      "bccls_formats": "Book, eBook, Audio Book on CD",
+      "bccls_copies": "Book: 0 holds / 23; eBook: 0 holds / 1; Audio Book on CD: 0 holds / 5",
+      "bccls_notes": "Chinese edition also held",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "IRB Media summary only",
+      "libby_ebook": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/7911685-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/On%20China-L.jpg"
+    },
+    {
+      "num": 79,
+      "title": "Careless People",
+      "author": "Sarah Wynn-Williams",
+      "bccls_formats": "Book, eBook, eAudiobook",
+      "bccls_copies": "Book: 0 holds / 86; eBook: 0 holds / 34; eAudiobook: 0 holds / 19",
+      "bccls_notes": "—",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "Audiobook Borrow verified on title page (checked 2026-11-09); no ebook edition found",
+      "libby_ebook": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/14852090-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Careless%20People-L.jpg"
+    },
+    {
+      "num": 80,
+      "title": "Lessons in Chemistry",
+      "author": "Bonnie Garmus",
+      "bccls_formats": "Book, eBook, Large Print, eAudiobook, Audio Book on CD",
+      "bccls_copies": "Book: 1 hold / 189; eBook: 14 holds / 0; Large Print: 0 holds / 56; eAudiobook: 0 holds / 5; Audio Book on CD: 0 holds / 18",
+      "bccls_notes": "eBook Checked Out (14 holds); Spanish/Russian/Korean/Chinese/Japanese editions also held (checked 2026-10-12)",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "No Hoopla record found on 2026-10-26 re-verification (summary only); was borrowable in both formats 2026-10-19",
+      "libby_ebook": {
+        "status": "hold",
+        "wait": "~6 weeks"
+      },
+      "libby_audio": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/12725772-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Lessons%20in%20Chemistry-L.jpg"
+    },
+    {
+      "num": 81,
+      "title": "All That We See or Seem",
+      "author": "Ken Liu",
+      "bccls_formats": "Book, eBook",
+      "bccls_copies": "Book: 0 holds / 14; eBook: 0 holds / 1",
+      "bccls_notes": "—",
+      "hoopla_ebook": {
+        "status": "now"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "—",
+      "libby_ebook": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/15135954-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/All%20That%20We%20See%20or%20Seem-L.jpg"
+    },
+    {
+      "num": 82,
+      "title": "Apple in China",
+      "author": "Patrick McGee",
+      "bccls_formats": "Book, eBook, eAudiobook, Audio Book on CD",
+      "bccls_copies": "Book: 0 holds / 46; eBook: 0 holds / 5; eAudiobook: holds/copies not shown (Checked Out); Audio Book on CD: 0 holds / 2",
+      "bccls_notes": "2026 edition also held: Book 0 holds / 1 (Paramus, checked out)",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "IRB Media summary only",
+      "libby_ebook": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "hold",
+        "wait": "Available soon"
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/15151586-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Apple%20in%20China-L.jpg"
+    },
+    {
+      "num": 83,
+      "title": "The Crucible of Time",
+      "author": "John Brunner",
+      "bccls_formats": "Book",
+      "bccls_copies": "Book: 0 holds / 1",
+      "bccls_notes": "Contained in 1995 omnibus 'Three complete novels'; no standalone; on shelf at Bloomfield",
+      "hoopla_ebook": {
+        "status": "now"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "—",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/4222605-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Crucible%20of%20Time-L.jpg"
+    },
+    {
+      "num": 84,
+      "title": "Nexus",
+      "author": "Yuval Noah Harari",
+      "bccls_formats": "Book, Large Print, Audio Book on CD, eBook, eAudiobook",
+      "bccls_copies": "Book: 0 holds / 74; Large Print: 0 holds / 6; Audio Book on CD: 0 holds / 7; eBook: 6 holds / 0; eAudiobook: 0 holds / 9",
+      "bccls_notes": "Formats aggregated across print + digital records; foreign-language editions also held (checked 2026-10-12) — Print formats retained from 2026-11-23 (digital-only record this week; print record not surfaced)",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "Not found on first page of 138 results (checked 2026-11-30); keyword search surfaced Sapiens/Homo Deus but no 'Nexus' by Harari",
+      "libby_ebook": {
+        "status": "hold",
+        "wait": "~12 weeks"
+      },
+      "libby_audio": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/14812834-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Nexus-L.jpg"
+    },
+    {
+      "num": 85,
+      "title": "Hyperion",
+      "author": "Dan Simmons",
+      "bccls_formats": "Book, eBook",
+      "bccls_copies": "Book: 2 holds / 7; eBook: holds/copies not shown (Check Availability)",
+      "bccls_notes": "Book 2 holds / 7 (2026-11-30); eBook via OverDrive \"Check Availability\"; separate Chinese-language record excluded (checked 2026-10-19)",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "No Hoopla record found on first page of 200 results (checked 2026-11-30); was borrowable in both formats 2026-10-19",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_notes": "English ebook shown as \"Not owned by your library\" (0 copies); only audiobook found was the Spanish edition, also not owned (checked 2026-10-19)",
+      "cover": "https://covers.openlibrary.org/b/id/380332-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Hyperion-L.jpg"
+    },
+    {
+      "num": 86,
+      "title": "The Left Hand of Darkness",
+      "author": "Ursula K. Le Guin",
+      "bccls_formats": "Book, eBook, eAudiobook, Audio Books",
+      "bccls_copies": "Book: 0 holds / 26; eBook: 0 holds / 1; eAudiobook: 2 holds / 0; Audio Books: 0 holds / 1",
+      "bccls_notes": "2026-11-30 sweep found the full record (Book 0 holds / 26; eBook 0 holds / 1; eAudiobook Checked Out, 2 holds / 0; Audio Books 0 holds / 1); the 2026-11-23 Book-only record (0 holds / 3) was under the full title \"Ursula K. Le Guin's the left hand of darkness\"",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "Audiobook Borrow verified on title page (checked 2026-11-09); ebook is only a study guide",
+      "libby_ebook": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "hold",
+        "wait": "~2 weeks"
+      },
+      "libby_notes": "50th Anniversary ed.; ebook available now, audiobook hold ~2 weeks (checked 2026-11-30)",
+      "cover": "https://covers.openlibrary.org/b/id/10618463-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Left%20Hand%20of%20Darkness-L.jpg"
+    },
+    {
+      "num": 87,
+      "title": "The Moon Is a Harsh Mistress",
+      "author": "Robert A. Heinlein",
+      "bccls_formats": "Book, Audio Books, eAudiobook, eBook",
+      "bccls_copies": "Book: 0 holds / 6; Audio Books: 0 holds / 1; eAudiobook: 1 hold / 0; eBook: holds/copies not shown (Check Availability)",
+      "bccls_notes": "Aggregated across print + OverDrive records; separate Japanese-language record excluded; eBook/eAudiobook figures retained from 2026-11-16 (separate digital record exists, no figures shown 2026-11-30)",
+      "hoopla_ebook": {
+        "status": "no"
+      },
+      "hoopla_audio": {
+        "status": "no"
+      },
+      "hoopla_notes": "No Hoopla record found on 2026-10-26 (confirmed by re-verification incl. Robert A. Heinlein author page); was borrowable in both formats 2026-10-19",
+      "libby_ebook": {
+        "status": "no",
+        "wait": null
+      },
+      "libby_audio": {
+        "status": "hold",
+        "wait": "~2 weeks"
+      },
+      "libby_notes": "Audiobook on hold (~2 weeks, checked 2026-11-09); ebook \"Not owned by your library\"",
+      "cover": "https://covers.openlibrary.org/b/id/14631258-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/The%20Moon%20Is%20a%20Harsh%20Mistress-L.jpg"
+    },
+    {
+      "num": 88,
+      "title": "Never Split the Difference",
+      "author": "Chris Voss",
+      "bccls_formats": "Book, eBook, eAudiobook, Audio Book on CD",
+      "bccls_copies": "Book: 3 holds / 32; eBook: 4 holds / 0; eAudiobook: 0 holds / 5; Audio Book on CD: 0 holds / 3",
+      "bccls_notes": "—",
+      "hoopla_ebook": {
+        "status": "now"
+      },
+      "hoopla_audio": {
+        "status": "now"
+      },
+      "hoopla_notes": "—",
+      "libby_ebook": {
+        "status": "hold",
+        "wait": "~8 weeks"
+      },
+      "libby_audio": {
+        "status": "now",
+        "wait": null
+      },
+      "libby_notes": "—",
+      "cover": "https://covers.openlibrary.org/b/id/8365942-L.jpg",
+      "cover_fallback": "https://covers.openlibrary.org/b/title/Never%20Split%20the%20Difference-L.jpg"
+    }
+  ]
+}
